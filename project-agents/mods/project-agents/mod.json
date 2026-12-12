@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "title": "Agents by project",
+  "palette": [
+    {
+      "command": "project-agents.create",
+      "title": "Project Agents: New Role Agent"
+    }
+  ]
+}

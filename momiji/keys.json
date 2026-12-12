@@ -1,0 +1,7 @@
+{
+  "global": {
+    "cmd-shift-n": "project-agents.new",
+    "cmd-shift-a": "mod.open:appearance",
+    "cmd-shift-f": "appearance.focus"
+  }
+}

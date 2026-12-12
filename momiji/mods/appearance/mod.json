@@ -1,0 +1,26 @@
+{
+  "place": "none",
+  "title": "Appearance",
+  "palette": [
+    {
+      "title": "Appearance: wallpaper and transparency",
+      "command": "mod.open",
+      "args": {
+        "name": "appearance"
+      },
+      "group": "Look",
+      "words": "background wallpaper transparency opacity theme"
+    },
+    {
+      "title": "Focus mode: on / off",
+      "command": "appearance.focus",
+      "group": "Look",
+      "words": "zen distraction hide sidebar panels"
+    }
+  ],
+  "overlay": {
+    "kind": "popup",
+    "width": 380,
+    "height": 680
+  }
+}
